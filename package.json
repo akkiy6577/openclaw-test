@@ -1,0 +1,22 @@
+{
+  "name": "openclaw-test",
+  "version": "1.0.0",
+  "description": "Node.js project initialized via OpenClaw",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akkiy6577/openclaw-test.git"
+  },
+  "keywords": ["nodejs", "openclaw"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/akkiy6577/openclaw-test/issues"
+  },
+  "homepage": "https://github.com/akkiy6577/openclaw-test#readme"
+}
